@@ -17,7 +17,7 @@
     "vitest": "5.1.2"
   },
   "dependencies": {
-    "@fission-ai/openspec": "2.2.0",
+    "@fission-ai/openspec": "2.3.0",
     "driver.js": "1.14.0",
     "lz-string": "1.5.0"
   }
